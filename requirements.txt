@@ -1,0 +1,7 @@
+flask
+pandas
+sqlalchemy
+pymysql
+matplotlib
+openai
+python-dotenv
